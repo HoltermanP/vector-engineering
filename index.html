@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261224-4">
+  <link rel="stylesheet" href="css/style.css?v=20261224-5">
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -905,7 +905,10 @@
             <li>KLIC, onderzoeken en raakvlakken verwerken in het ontwerp</li>
             <li>Werken met onze procestool en meedenken over de doorontwikkeling</li>
           </ul>
-          <a class="button primary" href="#contact" data-vacature="Trac&eacute;-engineer">Reageer <span aria-hidden="true">→</span></a>
+          <div class="job-actions">
+            <button class="button primary" type="button" data-job-open="trace">Lees meer <span aria-hidden="true">→</span></button>
+            <a class="job-direct" href="#contact" data-vacature="Trac&eacute;-engineer">Direct reageren</a>
+          </div>
         </article>
 
         <article class="job-card">
@@ -920,7 +923,10 @@
             <li>Sturen op het kritieke pad: ZRO&rsquo;s, stationslocaties, onderzoeken en vergunningen</li>
             <li>Risico&rsquo;s en raakvlakken beheersen, samen met het team</li>
           </ul>
-          <a class="button primary" href="#contact" data-vacature="Projectleider">Reageer <span aria-hidden="true">→</span></a>
+          <div class="job-actions">
+            <button class="button primary" type="button" data-job-open="projectleider">Lees meer <span aria-hidden="true">→</span></button>
+            <a class="job-direct" href="#contact" data-vacature="Projectleider">Direct reageren</a>
+          </div>
         </article>
 
         <article class="job-card">
@@ -935,7 +941,10 @@
             <li>Grondzaken en ZRO&rsquo;s afstemmen met eigenaren en rentmeesters</li>
             <li>Omgevingsrisico&rsquo;s al in het SO en VO inbrengen</li>
           </ul>
-          <a class="button primary" href="#contact" data-vacature="Omgevingsmanager">Reageer <span aria-hidden="true">→</span></a>
+          <div class="job-actions">
+            <button class="button primary" type="button" data-job-open="omgeving">Lees meer <span aria-hidden="true">→</span></button>
+            <a class="job-direct" href="#contact" data-vacature="Omgevingsmanager">Direct reageren</a>
+          </div>
         </article>
       </div>
 
@@ -972,6 +981,88 @@
       </div>
 
       <p class="job-foot">Staat jouw functie er niet bij, maar herken je je in onze manier van werken? Wil je het vak leren, of ken je iemand die dat wil? <a href="#contact" data-vacature="Open sollicitatie">Stuur een open sollicitatie</a> of <a href="#contact">neem contact met ons op</a>.</p>
+
+      <dialog class="job-dialog" data-job-dialog aria-labelledby="jobDialogTitle">
+        <button class="job-dialog-close" type="button" data-job-close aria-label="Sluiten">&times;</button>
+        <div class="job-dialog-body">
+          <ul class="job-tags" aria-label="Kenmerken">
+            <li>Zzp of vast</li>
+            <li>Flexibele inzet</li>
+          </ul>
+          <h3 id="jobDialogTitle" class="job-dialog-title" data-job-title tabindex="-1">Vacature</h3>
+
+          <div data-job-detail="trace" data-job-name="Trac&eacute;-engineer" hidden>
+            <p class="job-dialog-lead">Een kabel van A naar B klinkt simpel. Tot je de ondergrond erbij pakt: leidingen van anderen, een watergang, een perceel waarvan de eigenaar nog van niets weet. Jij legt daar een trac&eacute; doorheen dat ook echt gebouwd kan worden.</p>
+            <h4>Wat je doet</h4>
+            <ul class="job-list">
+              <li>Trac&eacute;studies en ontwerpen uitwerken voor 10/20 kV-kabelverbindingen en transportleidingen, van SO tot DO</li>
+              <li>KLIC, onderzoeken en raakvlakken vertalen naar keuzes in het ontwerp</li>
+              <li>Kruisingen, boringen en lastige passages oplossen, samen met de omgevingsmanager en de projectleider</li>
+              <li>Werken met onze procestool en aangeven wat er beter aan kan</li>
+            </ul>
+            <h4>Wat je meebrengt</h4>
+            <ul class="job-list">
+              <li>Ervaring met ondergrondse infra of civiele techniek, of het technisch inzicht om het snel te leren</li>
+              <li>Je draait je hand niet om voor GIS en CAD</li>
+              <li>Je ziet zelf wat er moet gebeuren en maakt af waar je aan begint</li>
+            </ul>
+          </div>
+
+          <div data-job-detail="projectleider" data-job-name="Projectleider" hidden>
+            <p class="job-dialog-lead">Een ontwerp is pas op tijd klaar als iemand het overzicht houdt. Jij weet waar het project staat, wat er volgende maand kan gaan schuiven en wie je daarvoor vandaag moet bellen.</p>
+            <h4>Wat je doet</h4>
+            <ul class="job-list">
+              <li>Ontwerpprojecten leiden voor netbeheerders, waterbedrijven en aannemers, van projectstart tot DO</li>
+              <li>Vast aanspreekpunt zijn voor de opdrachtgever, met heldere afspraken en zonder verrassingen achteraf</li>
+              <li>Sturen op het kritieke pad: ZRO&rsquo;s, stationslocaties, onderzoeken en vergunningen</li>
+              <li>Planning, kwaliteit en budget bewaken en risico&rsquo;s op tafel leggen voordat ze een probleem worden</li>
+            </ul>
+            <h4>Wat je meebrengt</h4>
+            <ul class="job-list">
+              <li>Ervaring als projectleider in infra, energie of water</li>
+              <li>Je kunt inhoudelijk meepraten met engineers en zakelijk met de opdrachtgever</li>
+              <li>Je houdt rust en overzicht, ook als de planning krap wordt</li>
+            </ul>
+          </div>
+
+          <div data-job-detail="omgeving" data-job-name="Omgevingsmanager" hidden>
+            <p class="job-dialog-lead">Het mooiste trac&eacute; is niets waard als de grondeigenaar nee zegt of de vergunning uitblijft. Jij zit vroeg aan tafel bij eigenaren, gemeenten en waterschappen, zodat het ontwerp straks ook de grond in kan.</p>
+            <h4>Wat je doet</h4>
+            <ul class="job-list">
+              <li>Vergunningen en meldingen co&ouml;rdineren en de doorlooptijd in de planning bewaken</li>
+              <li>Grondzaken en ZRO&rsquo;s afstemmen met eigenaren en rentmeesters</li>
+              <li>Omgevingsrisico&rsquo;s al in het SO en VO inbrengen, zodat het trac&eacute; er rekening mee houdt</li>
+              <li>Gesprekken voeren aan de keukentafel en op het gemeentehuis</li>
+            </ul>
+            <h4>Wat je meebrengt</h4>
+            <ul class="job-list">
+              <li>Ervaring met omgevingsmanagement, vergunningen of grondzaken in de infra</li>
+              <li>Je praat net zo makkelijk met een agrari&euml;r als met een vergunningverlener</li>
+              <li>Je denkt mee over het ontwerp en wacht niet tot het klaar is</li>
+            </ul>
+          </div>
+
+          <div class="job-dialog-shared">
+            <div>
+              <h4>Hoe we werken</h4>
+              <p>Met een klein team en korte lijnen. Onze procestool neemt veel uitzoekwerk, tekenwerk en rekenwerk over, dus jouw tijd gaat naar beoordelen, kiezen en afstemmen. Loopt er iets vast, dan bel je elkaar. Een goed idee voor de werkwijze of de tool voeren we snel door.</p>
+            </div>
+            <div>
+              <h4>Wat we van je vragen</h4>
+              <p>Flexibiliteit werkt bij ons twee kanten op. Jij bepaalt mee hoe en wanneer je werkt, en je springt bij als een project daarom vraagt. We gaan voor het maximale resultaat: een ontwerp dat klopt, op tijd af is en waar de aannemer mee verder kan.</p>
+            </div>
+            <div>
+              <h4>Wat je ervoor terugkrijgt</h4>
+              <p>Wie zich zo inzet, wordt daar bij ons voor beloond. Met een tarief of salaris dat past bij wat je levert, vrijheid om je werk zelf in te richten en een stem in hoe we het doen.</p>
+            </div>
+          </div>
+
+          <div class="job-dialog-actions">
+            <a class="button primary" href="#contact" data-vacature="" data-job-apply>Reageer op deze vacature <span aria-hidden="true">→</span></a>
+            <button class="job-direct" type="button" data-job-close>Terug naar de vacatures</button>
+          </div>
+        </div>
+      </dialog>
     </section>
 
     <div class="vector-rule" aria-hidden="true"></div>
@@ -1055,6 +1146,6 @@
     </nav>
   </footer>
 
-  <script src="js/main.js?v=20261224-1"></script>
+  <script src="js/main.js?v=20261224-2"></script>
 </body>
 </html>

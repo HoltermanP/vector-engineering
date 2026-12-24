@@ -56,6 +56,47 @@ document.querySelectorAll('[data-vacature]').forEach((link) => {
   });
 });
 
+// Vacature: uitgebreide tekst openen in een dialoog
+const jobDialog = document.querySelector('[data-job-dialog]');
+
+if (jobDialog && typeof jobDialog.showModal === 'function') {
+  const jobTitle = jobDialog.querySelector('[data-job-title]');
+  const jobApply = jobDialog.querySelector('[data-job-apply]');
+  const jobDetails = jobDialog.querySelectorAll('[data-job-detail]');
+
+  const openJob = (key) => {
+    let name = '';
+    jobDetails.forEach((detail) => {
+      const match = detail.dataset.jobDetail === key;
+      detail.hidden = !match;
+      if (match) name = detail.dataset.jobName;
+    });
+    if (!name) return;
+    jobTitle.textContent = name;
+    jobApply.dataset.vacature = name;
+    jobDialog.showModal();
+    jobDialog.scrollTop = 0;
+    jobTitle.focus();
+  };
+
+  document.querySelectorAll('[data-job-open]').forEach((button) => {
+    const card = button.closest('.job-card');
+    if (!card) return;
+    card.classList.add('is-clickable');
+    card.addEventListener('click', (event) => {
+      if (event.target.closest('a')) return;
+      openJob(button.dataset.jobOpen);
+    });
+  });
+
+  jobDialog.querySelectorAll('[data-job-close]').forEach((button) => button.addEventListener('click', () => jobDialog.close()));
+  jobApply.addEventListener('click', () => jobDialog.close());
+  // Klik op de achtergrond sluit de dialoog
+  jobDialog.addEventListener('click', (event) => { if (event.target === jobDialog) jobDialog.close(); });
+} else {
+  document.querySelectorAll('[data-job-open]').forEach((button) => { button.hidden = true; });
+}
+
 if (contactForm) {
   const submitButton = contactForm.querySelector('button[type="submit"]');
   const endpoint = contactForm.getAttribute('action') || '/api/contact';
