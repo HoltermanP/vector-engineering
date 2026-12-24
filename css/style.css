@@ -1779,3 +1779,15 @@ p:last-child { margin-bottom: 0; }
   .job-card { padding: 24px 22px; }
 }
 @media (prefers-reduced-motion: reduce) { .job-card, .job-card .button span { transition: none; } .job-card:hover { transform: none; } }
+
+/* ---------- Samengevoegde secties ---------- */
+.discipline-grid.discipline-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1020px) { .discipline-grid.discipline-grid-3 { grid-template-columns: 1fr; } }
+
+.speed-section .gain-grid-3 .gain-card h3 { font-size: 1.2rem; }
+.service-card.speed-data { margin-top: 64px; }
+
+.job-train { margin-top: 72px; padding-top: 44px; border-top: 1px solid var(--line); }
+.job-train-title { max-width: 26em; margin-bottom: 16px; font-size: clamp(1.4rem, 1.05rem + 1.2vw, 1.9rem); line-height: 1.2; }
+.job-train-lead { max-width: 42em; margin-bottom: 0; color: var(--muted); font-size: 1.05rem; }
+.job-train + .job-dna { margin-top: 40px; row-gap: 40px; }
