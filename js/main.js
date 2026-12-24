@@ -38,6 +38,24 @@ document.querySelectorAll('a[href^="#"]').forEach((link) => {
   });
 });
 
+// Reageren op een vacature: zet de functie alvast in het berichtveld
+document.querySelectorAll('[data-vacature]').forEach((link) => {
+  link.addEventListener('click', () => {
+    const field = contactForm && contactForm.querySelector('textarea[name="message"]');
+    if (!field) return;
+
+    const job = link.dataset.vacature;
+    const intro = job === 'Open sollicitatie' ? 'Open sollicitatie\n\n' : `Reactie op vacature: ${job}\n\n`;
+    const prefilled = /^(Reactie op vacature: .*|Open sollicitatie)\n\n$/.test(field.value);
+    if (!field.value.trim() || prefilled) field.value = intro;
+
+    setTimeout(() => {
+      field.focus({ preventScroll: true });
+      field.setSelectionRange(field.value.length, field.value.length);
+    }, 700);
+  });
+});
+
 if (contactForm) {
   const submitButton = contactForm.querySelector('button[type="submit"]');
   const endpoint = contactForm.getAttribute('action') || '/api/contact';
