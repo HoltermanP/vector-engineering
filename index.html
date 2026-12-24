@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261224-3">
+  <link rel="stylesheet" href="css/style.css?v=20261224-4">
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -981,27 +981,34 @@
         <p class="section-kicker">Contact</p>
         <h2>Een engineeringvraagstuk of eerste kennismaking?</h2>
         <p>Stuur een bericht. We reageren snel en denken concreet mee, van tracéstudie tot definitief ontwerp.</p>
-        <dl>
+        <div class="contact-people">
+          <p class="contact-label">Direct contact</p>
+          <ul>
+            <li>
+              <div><strong>Robert</strong><span>Zorgt dat alles op elkaar aansluit en het werk blijft lopen.</span></div>
+              <a href="tel:+31652846574">06-52846574</a>
+            </li>
+            <li>
+              <div><strong>Patrick</strong><span>Laat AI en slimme tools het uitzoekwerk doen.</span></div>
+              <a href="tel:+31630985351">06-30985351</a>
+            </li>
+            <li>
+              <div><strong>Juust</strong><span>Kijkt of het technisch klopt &eacute;n of het straks ook te bouwen is.</span></div>
+              <a href="tel:+31643973210">06-43973210</a>
+            </li>
+          </ul>
+        </div>
+        <dl class="contact-facts">
           <div>
             <dt>E-mail</dt>
             <dd><a href="mailto:info@vector-engineering.nl">info@vector-engineering.nl</a></dd>
           </div>
           <div>
-            <dt>Direct contact</dt>
-            <dd class="contact-person">Robert: <a href="tel:+31652846574">06-52846574</a><small>Zorgt dat alles op elkaar aansluit en het werk blijft lopen.</small></dd>
-            <dd class="contact-person">Patrick: <a href="tel:+31630985351">06-30985351</a><small>Laat AI en slimme tools het uitzoekwerk doen.</small></dd>
-            <dd class="contact-person">Juust: <a href="tel:+31643973210">06-43973210</a><small>Kijkt of het technisch klopt &eacute;n of het straks ook te bouwen is.</small></dd>
-          </div>
-          <div>
             <dt>Regio</dt>
             <dd>Nederland</dd>
           </div>
-          <div>
-            <dt>Bedrijfsgegevens</dt>
-            <dd>Vector-Engineering B.V.</dd>
-            <dd>KVK-nummer: 95714987</dd>
-          </div>
         </dl>
+        <p class="contact-legal">Vector-Engineering B.V. &middot; KVK-nummer: 95714987</p>
       </div>
 
       <form class="contact-form" id="contactForm" action="/api/contact" method="post" novalidate>

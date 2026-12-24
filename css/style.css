@@ -1792,5 +1792,19 @@ p:last-child { margin-bottom: 0; }
 .job-train-lead { max-width: 42em; margin-bottom: 0; color: var(--muted); font-size: 1.05rem; }
 .job-train + .job-dna { margin-top: 40px; row-gap: 40px; }
 
-.contact-copy .contact-person + .contact-person { margin-top: 14px; }
-.contact-copy .contact-person small { display: block; max-width: 34em; margin-top: 3px; color: rgba(255, 255, 255, .72); font-size: .9rem; font-weight: 400; line-height: 1.5; }
+/* ---------- Contact: personen, gegevens ---------- */
+.contact-people { margin-top: 36px; }
+.contact-copy .contact-label { margin: 0 0 10px; color: var(--amber); font-family: var(--font-mono); font-size: .7rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.contact-people ul { margin: 0; padding: 0; list-style: none; border: 1px solid rgba(255, 255, 255, .14); border-left: 3px solid var(--amber); border-radius: var(--radius); background: rgba(255, 255, 255, .05); }
+.contact-people li { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 14px 20px; }
+.contact-people li + li { border-top: 1px solid rgba(255, 255, 255, .1); }
+.contact-people strong { display: block; color: var(--white); font-family: var(--font-head); font-size: 1.05rem; }
+.contact-people span { display: block; margin-top: 2px; color: rgba(255, 255, 255, .72); font-size: .9rem; line-height: 1.45; }
+.contact-people a { flex: none; color: var(--amber); font-weight: 600; white-space: nowrap; transition: color .15s ease; }
+.contact-people a:hover { color: var(--white); }
+.contact-copy dl.contact-facts { grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); margin-top: 12px; }
+.contact-copy .contact-legal { margin: 16px 0 0; color: rgba(255, 255, 255, .55); font-size: .82rem; }
+@media (max-width: 560px) {
+  .contact-people li { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .contact-copy dl.contact-facts { grid-template-columns: 1fr; }
+}
