@@ -1002,41 +1002,6 @@ h3 { margin-bottom: 10px; font-size: 1.15rem; font-weight: 600; line-height: 1.3
 .check-row strong { display: block; margin-bottom: 6px; color: var(--white); font-family: var(--font-head); font-size: 1.05rem; }
 .check-row span { color: rgba(255, 255, 255, .66); font-size: .94rem; line-height: 1.5; }
 
-/* ---------- Samenwerken ---------- */
-.vacancies {
-  color: var(--white);
-  background:
-    linear-gradient(var(--grid-line) 1px, transparent 1px) 0 0 / 56px 56px,
-    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px) 0 0 / 56px 56px,
-    linear-gradient(120deg, #0a7d4f 0%, #0b8f5c 45%, #0a8a80 100%);
-}
-.vacancies .section-kicker { color: #ffe9a8; }
-.vacancies h2 { color: var(--white); }
-
-.vacancies .band-content { display: block; }
-
-.collab-card {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: clamp(28px, 5vw, 72px);
-  align-items: end;
-}
-
-.collab-card h2 { max-width: 20em; margin-bottom: 0; font-size: clamp(1.9rem, 3.4vw, 2.9rem); }
-
-.collab-cta {
-  display: grid;
-  gap: 16px;
-  justify-items: start;
-  width: 290px;
-  padding-left: clamp(24px, 3vw, 40px);
-  border-left: 1px solid rgba(255, 255, 255, .25);
-}
-
-.collab-cta p { margin: 0; color: rgba(255, 255, 255, .88); font-size: 1.02rem; line-height: 1.5; }
-.collab-cta .button span { display: inline-block; margin-left: 8px; transition: transform .18s ease; }
-.collab-cta .button:hover span { transform: translateX(4px); }
-
 /* ---------- Contact ---------- */
 .contact-section {
   display: grid;
@@ -1187,7 +1152,6 @@ h3 { margin-bottom: 10px; font-size: 1.15rem; font-weight: 600; line-height: 1.3
   .expertise-layout,
   .expertise-layout.reverse,
   .ai-section .band-content,
-  .vacancies .band-content,
   .contact-section { grid-template-columns: 1fr; }
 
   .hero { min-height: auto; gap: 36px; }
@@ -1225,8 +1189,6 @@ h3 { margin-bottom: 10px; font-size: 1.15rem; font-weight: 600; line-height: 1.3
   .compare-track { height: 38px; }
   .compare-saved { font-size: .74rem; padding-left: 8px; }
 
-  .collab-card { grid-template-columns: 1fr; align-items: start; }
-  .collab-cta { width: auto; padding-left: 0; padding-top: 24px; border-left: 0; border-top: 1px solid rgba(255, 255, 255, .25); }
   .contact-form { padding: 28px 22px; }
   .site-footer { display: grid; }
 }
@@ -1268,8 +1230,6 @@ h3 { margin-bottom: 10px; font-size: 1.15rem; font-weight: 600; line-height: 1.3
 
 .process-band .band-overlay { background: linear-gradient(100deg, rgba(5, 35, 38, .88) 0%, rgba(6, 50, 52, .68) 60%, rgba(6, 50, 52, .5) 100%); }
 .ai-section .band-overlay { background: linear-gradient(100deg, rgba(4, 28, 30, .9) 0%, rgba(5, 40, 42, .62) 60%, rgba(5, 40, 42, .45) 100%); }
-.vacancies .band-overlay { background: linear-gradient(100deg, rgba(8, 92, 60, .9) 0%, rgba(10, 110, 100, .78) 100%); }
-.vacancies .band-media img { filter: grayscale(1) contrast(1.1); mix-blend-mode: luminosity; opacity: .55; }
 
 .hero-logo { z-index: 0; }
 .hero-landscape { z-index: 1; }
@@ -1295,12 +1255,9 @@ h3 { margin-bottom: 10px; font-size: 1.15rem; font-weight: 600; line-height: 1.3
 }
 .process-band .band-overlay { background: rgba(5, 35, 38, .32); }
 .ai-section .band-overlay { background: rgba(4, 28, 30, .3); }
-.vacancies .band-overlay { background: linear-gradient(100deg, rgba(8, 92, 60, .72) 0%, rgba(10, 110, 100, .5) 100%); }
-.vacancies .band-media img { opacity: .8; }
 
 .process-list,
-.ai-copy,
-.vacancies .band-content > div:first-child {
+.ai-copy {
   padding: clamp(24px, 3vw, 40px);
   background: rgba(4, 28, 30, .72);
   border: 1px solid rgba(255, 255, 255, .12);
@@ -1308,8 +1265,6 @@ h3 { margin-bottom: 10px; font-size: 1.15rem; font-weight: 600; line-height: 1.3
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
 }
-
-.vacancies .band-content > div:first-child { background: rgba(6, 60, 44, .7); }
 
 .process-item p, .ai-copy p { color: rgba(255, 255, 255, .88); }
 .ai-panel { background: rgba(4, 28, 30, .72); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
@@ -1422,8 +1377,6 @@ h3 { margin-bottom: 10px; font-size: 1.15rem; font-weight: 600; line-height: 1.3
 }
 .process-band .band-overlay { background: rgba(5, 35, 38, .66); }
 .ai-section .band-overlay { background: rgba(4, 28, 30, .64); }
-.vacancies .band-overlay { background: linear-gradient(100deg, rgba(8, 92, 60, .88) 0%, rgba(10, 110, 100, .78) 100%); }
-.vacancies .band-media img { opacity: .6; }
 
 .hero-panel { background: rgba(4, 28, 30, .8); border-color: rgba(255, 255, 255, .16); }
 .panel-list > div { color: rgba(255, 255, 255, .9); }
@@ -1431,7 +1384,6 @@ h3 { margin-bottom: 10px; font-size: 1.15rem; font-weight: 600; line-height: 1.3
 .process-list,
 .ai-copy,
 .ai-panel { background: rgba(4, 28, 30, .86); }
-.vacancies .band-content > div:first-child { background: rgba(6, 52, 40, .86); }
 .process-item p, .ai-copy p { color: rgba(255, 255, 255, .92); }
 .check-row span { color: rgba(255, 255, 255, .88); }
 
@@ -1650,7 +1602,7 @@ h3 { margin-bottom: 10px; font-size: 1.15rem; font-weight: 600; line-height: 1.3
 }
 
 /* ---------- Typografie: rustigere koppen, nette regelafbreking, leesbare alinea's ---------- */
-h1, h2, h3, .safety-foot, .collab-cta p { text-wrap: balance; }
+h1, h2, h3, .safety-foot { text-wrap: balance; }
 p, li, dd, figcaption { text-wrap: pretty; }
 
 h1 {
@@ -1687,7 +1639,6 @@ h3 { font-size: 1.1rem; }
 p { margin-bottom: 1.05em; }
 p:last-child { margin-bottom: 0; }
 
-.collab-card h2 { max-width: 22em; font-size: clamp(1.6rem, 1.1rem + 1.7vw, 2.4rem); }
 .safety-head h2 { max-width: 20em; }
 .process-band h2 { max-width: 24em; }
 
@@ -1699,7 +1650,6 @@ p:last-child { margin-bottom: 0; }
 @media (max-width: 680px) {
   h1 { font-size: clamp(1.85rem, 8vw, 2.2rem); line-height: 1.1; }
   h2 { font-size: clamp(1.4rem, 6vw, 1.65rem); line-height: 1.2; }
-  .collab-card h2 { font-size: clamp(1.45rem, 6.4vw, 1.75rem); }
   .hero-intro { font-size: 1.02rem; }
 }
 
